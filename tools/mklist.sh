@@ -82,5 +82,5 @@ echo "gerado: $out (serial $serial)"
 if [ -n "${FRSDOS_KEY:-}" ]; then
     "$(dirname "$0")/signlist.sh" "$FRSDOS_KEY" "$out"
 else
-    echo "cade a key seu atrasa boia? nao tem como assinar, o sistema vai recusar lista sem assinatura (usa tools/signlist.sh)." >&2
+    echo "cade a key seu atrasa boia? nao tem como assinar, o sistema vai recusar lista sem assinatura (use tools/signlist.sh)." >&2
 fi

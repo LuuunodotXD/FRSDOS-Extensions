@@ -1,0 +1,3 @@
+#serial=1
+# name|version|zip_size|installed_size|sha256|type|info
+ola|1.0|460|102|578c536ec929590138b58899a184afa36222d7e020b6caa083247c8db6c3b8da|cmd|Exemplo: diz ola
