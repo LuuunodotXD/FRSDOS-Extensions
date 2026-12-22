@@ -1,0 +1,6 @@
+name=ola
+version=1.0
+type=cmd
+info=Exemplo: diz ola
+os=0.9
+author=voce
