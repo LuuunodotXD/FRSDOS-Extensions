@@ -54,7 +54,7 @@ Nomes de arquivo seguem o limite 8.3 do sistema de arquivos.
 
 ## Publicando
 
-As ferramentas ficam na pasta `tools/` (shell POSIX; precisam de `zip`, `unzip`, `sha256sum` e `openssl`).
+As ferramentas ficam na pasta `tools/` (shell POSIX; precisam de `bsdtar` (libarchive), `sha256sum` e `openssl`).
 
 **Uma vez só**, gere o par de chaves que assina a lista:
 
