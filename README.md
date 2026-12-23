@@ -17,6 +17,8 @@ Cada extensão é um arquivo `.zip` na pasta `pkg/`, e a lista de pacotes dispon
 | `em z <pacote>` | Baixa só o zip, sem instalar |
 | `em x <arquivo.zip>` | Instala a partir de um zip local |
 
+No Balloon há também uma janela gráfica, **Extensões** (ícone na dock): abas Disponíveis / Instaladas / Atualizações, busca, detalhes do pacote, barra de progresso e botão para atualizar tudo.
+
 As extensões ficam em `C:/APPS/<nome>/`. Todo executável (`.bin`, `.cha`) na raiz da pasta vira um comando, pela busca do `PATH`.
 Extensões do tipo `app` também ganham um atalho no desktop do Balloon.
 
