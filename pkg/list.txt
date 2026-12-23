@@ -1,3 +1,4 @@
-#serial=1
+#serial=3
 # name|version|zip_size|installed_size|sha256|type|info
+beep|1.0|2581|6319|d92fc681afb91ed7bbe3f601e344266173effcd74c8dbeae8aeccf68875bda83|app|make a 5 seconds beep in pcspk
 ola|1.0|460|102|578c536ec929590138b58899a184afa36222d7e020b6caa083247c8db6c3b8da|cmd|Exemplo: diz ola
